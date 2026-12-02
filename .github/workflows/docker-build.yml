@@ -15,3 +15,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build Docker image
         run: docker build -t edisonpaul4/mi-segunda-imagen:${{ github.run_id }} .
+      - name: Push Docker image
+        run: docker push edisonpaul4/mi-segunda-imagen:${{ github.run_id }}
