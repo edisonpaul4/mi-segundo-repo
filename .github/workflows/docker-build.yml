@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Docker Login
+        run: docker login
       - name: Build Docker image
         run: docker build -t edisonpaul4/mi-segunda-imagen:${{ github.run_id }} .
       - name: Push Docker image
