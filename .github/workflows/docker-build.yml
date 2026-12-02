@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Docker Login
-        run: docker login
+        run: docker login -u edisonpaul4 -p ${{ secrets.DOCKERHUB_PAT }}
       - name: Build Docker image
         run: docker build -t edisonpaul4/mi-segunda-imagen:${{ github.run_id }} .
       - name: Push Docker image
