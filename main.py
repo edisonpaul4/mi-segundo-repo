@@ -1,9 +1,11 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from urllib.parse import urlsplit
 
 
 class HelloHandler(BaseHTTPRequestHandler):
     def do_GET(self):
-        body = "Hola mundo".encode("utf-8")
+        message = "chao" if urlsplit(self.path).path == "/hola" else "Hola mundo"
+        body = message.encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "text/plain; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
