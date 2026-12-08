@@ -16,6 +16,9 @@ spec:
       containers:
         - name: mi-segunda-app
           image: edisonpaul4/mi-segunda-imagen:47019129012
+          envFrom:
+            - configMapRef:
+                name: mi-segunda-app-config
           resources:
             requests:
               cpu: "500m"
