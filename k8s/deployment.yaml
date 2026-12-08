@@ -25,18 +25,3 @@ spec:
               memory: "2G"
           ports:
             - containerPort: 8000
-          livenessProbe:
-            httpGet:
-              path: /health/live
-              port: 8000
-            periodSeconds: 10
-            timeoutSeconds: 2
-            failureThreshold: 3
-          readinessProbe:
-            httpGet:
-              path: /health/ready
-              port: 8000
-            periodSeconds: 5
-            timeoutSeconds: 2
-            failureThreshold: 3
-            successThreshold: 1
