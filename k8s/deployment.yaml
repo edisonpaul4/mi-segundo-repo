@@ -16,5 +16,12 @@ spec:
       containers:
         - name: mi-segunda-app
           image: edisonpaul4/mi-segunda-imagen:47019129012
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "1G"
+            limits:
+              cpu: "1000m"
+              memory: "2G"
           ports:
             - containerPort: 8000
