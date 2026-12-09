@@ -1,5 +1,4 @@
 apiVersion: v1
 kind: Namespace
 metadata:
-  name: vm-alumno-24
-  
+  name: saomgp0517-dev
