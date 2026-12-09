@@ -1,0 +1,23 @@
+appName: mi-segunda-app
+
+image:
+  repository: edisonpaul4/mi-segunda-imagen
+  tag: "47019129012"
+
+replicaCount: 5
+port: 8000
+appEnv: development
+
+resources:
+  requests:
+    cpu: "500m"
+    memory: "1G"
+  limits:
+    cpu: "1000m"
+    memory: "2G"
+
+autoscaling:
+  minReplicas: 2
+  maxReplicas: 5
+  cpuUtilization: 80
+  memoryUtilization: 80
