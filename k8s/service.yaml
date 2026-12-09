@@ -8,6 +8,6 @@ spec:
   selector:
     app: mi-segunda-app
   ports:
-    - port: 8000 // puerto al que escucha el servicio
-      targetPort: 8000 // puerto del contenedor
+    - port: 8000
+      targetPort: 8000
       protocol: TCP
