@@ -1,4 +1,4 @@
 apiVersion: v1
 kind: Namespace
 metadata:
-  name: vm-alumno-34
+  name: edisonpaul4-dev

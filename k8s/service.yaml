@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: mi-segunda-app
-  namespace: vm-alumno-34
+  namespace: edisonpaul4-dev
 spec:
   type: ClusterIP
   selector:

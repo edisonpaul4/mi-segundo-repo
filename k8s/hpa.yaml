@@ -2,7 +2,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: mi-segunda-app
-  namespace: vm-alumno-34
+  namespace: edisonpaul4-dev
 spec:
   scaleTargetRef:
     apiVersion: apps/v1

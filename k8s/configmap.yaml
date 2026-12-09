@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: mi-segunda-app-config
-  namespace: vm-alumno-34
+  namespace: edisonpaul4-dev
 data:
   APP_NAME: "mi-segunda-app"
   APP_ENV: "development"
