@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: mi-segunda-app
-  namespace: edisonpaul4-dev
+  namespace: saomgp0517-dev
 spec:
   type: ClusterIP
   selector:

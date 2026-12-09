@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: mi-segunda-app
-  namespace: edisonpaul4-dev
+  namespace: saomgp0517-dev
 spec:
   replicas: 5
   selector:
@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: mi-segunda-app
-          image: edisonpaul4/mi-segunda-imagen:47019129012
+          image: sochoa13/mi-segunda-imagen:48200089589-1
           envFrom:
             - configMapRef:
                 name: mi-segunda-app-config
