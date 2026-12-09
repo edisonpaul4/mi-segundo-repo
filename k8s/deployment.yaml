@@ -2,7 +2,6 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: mi-segunda-app
-  namespace: vm-alumno-34
 spec:
   replicas: 5
   selector:
@@ -15,7 +14,7 @@ spec:
     spec:
       containers:
         - name: mi-segunda-app
-          image: edisonpaul4/mi-segunda-imagen:47019129012
+          image: registry.invalid/mi-segunda-imagen:configure-before-deploy
           envFrom:
             - configMapRef:
                 name: mi-segunda-app-config
