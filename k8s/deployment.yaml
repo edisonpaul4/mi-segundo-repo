@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: mi-segunda-app
-          image: registry.invalid/mi-segunda-imagen:configure-before-deploy
+          image: sochoa13/mi-segunda-imagen:48200089589-1
           envFrom:
             - configMapRef:
                 name: mi-segunda-app-config
